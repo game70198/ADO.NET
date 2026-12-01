@@ -1,0 +1,11 @@
+C:\Users\User\Desktop\C#上課內容\ADO.NET\Lab_1130_ADO.NET\Lab_1130_ADO.NET\bin\Debug\Lab_1130_ADO.NET.exe.config
+C:\Users\User\Desktop\C#上課內容\ADO.NET\Lab_1130_ADO.NET\Lab_1130_ADO.NET\bin\Debug\Lab_1130_ADO.NET.exe
+C:\Users\User\Desktop\C#上課內容\ADO.NET\Lab_1130_ADO.NET\Lab_1130_ADO.NET\bin\Debug\Lab_1130_ADO.NET.pdb
+C:\Users\User\Desktop\C#上課內容\ADO.NET\Lab_1130_ADO.NET\Lab_1130_ADO.NET\obj\Debug\Day2.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\C#上課內容\ADO.NET\Lab_1130_ADO.NET\Lab_1130_ADO.NET\obj\Debug\Lab_1130_ADO.NET.Form1.resources
+C:\Users\User\Desktop\C#上課內容\ADO.NET\Lab_1130_ADO.NET\Lab_1130_ADO.NET\obj\Debug\Lab_1130_ADO.NET.Form2.resources
+C:\Users\User\Desktop\C#上課內容\ADO.NET\Lab_1130_ADO.NET\Lab_1130_ADO.NET\obj\Debug\Lab_1130_ADO.NET.Properties.Resources.resources
+C:\Users\User\Desktop\C#上課內容\ADO.NET\Lab_1130_ADO.NET\Lab_1130_ADO.NET\obj\Debug\Day2.csproj.GenerateResource.cache
+C:\Users\User\Desktop\C#上課內容\ADO.NET\Lab_1130_ADO.NET\Lab_1130_ADO.NET\obj\Debug\Day2.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\C#上課內容\ADO.NET\Lab_1130_ADO.NET\Lab_1130_ADO.NET\obj\Debug\Lab_1130_ADO.NET.exe
+C:\Users\User\Desktop\C#上課內容\ADO.NET\Lab_1130_ADO.NET\Lab_1130_ADO.NET\obj\Debug\Lab_1130_ADO.NET.pdb

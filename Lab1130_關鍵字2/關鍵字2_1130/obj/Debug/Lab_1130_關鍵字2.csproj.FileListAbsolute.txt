@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\關鍵字2_1130\關鍵字2_1130\bin\Debug\關鍵字2_1130.exe.config
+C:\Users\User\source\repos\關鍵字2_1130\關鍵字2_1130\bin\Debug\關鍵字2_1130.exe
+C:\Users\User\source\repos\關鍵字2_1130\關鍵字2_1130\bin\Debug\關鍵字2_1130.pdb
+C:\Users\User\source\repos\關鍵字2_1130\關鍵字2_1130\obj\Debug\Lab_1130_關鍵字2.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\關鍵字2_1130\關鍵字2_1130\obj\Debug\Lab_1130_關鍵字2.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\關鍵字2_1130\關鍵字2_1130\obj\Debug\關鍵字2_1130.exe
+C:\Users\User\source\repos\關鍵字2_1130\關鍵字2_1130\obj\Debug\關鍵字2_1130.pdb
+C:\Users\User\Desktop\C#上課內容\ADO.NET\Lab1130_關鍵字2\關鍵字2_1130\bin\Debug\關鍵字2_1130.exe.config
+C:\Users\User\Desktop\C#上課內容\ADO.NET\Lab1130_關鍵字2\關鍵字2_1130\bin\Debug\關鍵字2_1130.exe
+C:\Users\User\Desktop\C#上課內容\ADO.NET\Lab1130_關鍵字2\關鍵字2_1130\bin\Debug\關鍵字2_1130.pdb
+C:\Users\User\Desktop\C#上課內容\ADO.NET\Lab1130_關鍵字2\關鍵字2_1130\obj\Debug\Lab_1130_關鍵字2.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\C#上課內容\ADO.NET\Lab1130_關鍵字2\關鍵字2_1130\obj\Debug\Lab_1130_關鍵字2.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\C#上課內容\ADO.NET\Lab1130_關鍵字2\關鍵字2_1130\obj\Debug\關鍵字2_1130.exe
+C:\Users\User\Desktop\C#上課內容\ADO.NET\Lab1130_關鍵字2\關鍵字2_1130\obj\Debug\關鍵字2_1130.pdb
